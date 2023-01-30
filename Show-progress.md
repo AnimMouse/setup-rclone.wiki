@@ -1,0 +1,1 @@
+To show progress, add the `-v` flag.
