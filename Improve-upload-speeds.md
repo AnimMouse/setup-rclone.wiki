@@ -1,6 +1,6 @@
 Increase chunk size and upload concurrency, refer to your backend in Rclone documentation.
 
-Be mindful of [GitHub-hosted runners' RAM](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources).
+Be mindful of [GitHub-hosted runners' RAM](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources).
 
 # Examples:
 ## Google Drive
