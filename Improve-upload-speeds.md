@@ -2,6 +2,8 @@ Increase chunk size and upload concurrency, refer to your backend in Rclone docu
 
 Be mindful of [GitHub-hosted runners' RAM](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources).
 
+If your runner hangs when running Rclone, it means that you have exhausted all the available memory, cancel the workflow and reduce chunk size and upload concurrency, or separate Rclone runs.
+
 # Examples:
 ## Google Drive
 ```yaml
